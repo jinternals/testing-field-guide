@@ -32,12 +32,12 @@ dependencies {
   testImplementation(platform("org.junit:junit-bom:6.1.3"))
   testImplementation("org.junit.jupiter:junit-jupiter")
   testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-  testImplementation("org.mockito:mockito-junit-jupiter:5.24.0")
+  testImplementation("org.mockito:mockito-junit-jupiter:5.25.0")
   testImplementation("org.assertj:assertj-core:3.27.7")
-  mockitoAgent("org.mockito:mockito-core:5.24.0") { isTransitive = false }
+  mockitoAgent("org.mockito:mockito-core:5.25.0") { isTransitive = false }
   "integrationTestImplementation"(
       "org.testcontainers:testcontainers-postgresql:2.0.5")
-  "integrationTestRuntimeOnly"("org.postgresql:postgresql:42.7.14")
+  "integrationTestRuntimeOnly"("org.postgresql:postgresql:42.7.15")
 }
 
 // UNIT tests: one JVM, many threads
